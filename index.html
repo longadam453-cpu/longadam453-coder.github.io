@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Long Adam | 3D Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      color: #fff;
+      overflow-x: hidden;
+    }
+
+    header {
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-direction: column;
+      text-align: center;
+      perspective: 1000px;
+    }
+
+    h1 {
+      font-size: 3.5rem;
+      transform: rotateX(10deg);
+      text-shadow: 0 10px 20px rgba(0,0,0,0.5);
+    }
+
+    p.subtitle {
+      margin-top: 10px;
+      font-size: 1.2rem;
+      opacity: 0.8;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card-container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.1);
+      padding: 30px;
+      border-radius: 20px;
+      backdrop-filter: blur(10px);
+      transform-style: preserve-3d;
+      transition: transform 0.4s;
+    }
+
+    .card:hover {
+      transform: rotateY(10deg) rotateX(10deg) scale(1.05);
+    }
+
+    .card h3 {
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 40px 20px;
+      opacity: 0.7;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      border: none;
+      border-radius: 30px;
+      background: #00c6ff;
+      color: #000;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #fff;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Long Adam</h1>
+  <p class="subtitle">Data Labeling | Quality Reviewer | Video Capture Specialist</p>
+  <button onclick="scrollToSection()">View My Work</button>
+</header>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a detail-oriented professional specializing in data labeling, quality assurance, and video analysis. With experience in handling large datasets and AI training projects, I ensure accuracy, consistency, and high-quality outputs.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>Data Labeling</h3>
+      <p>Image, text, and video annotation with high accuracy.</p>
+    </div>
+    <div class="card">
+      <h3>Quality Review</h3>
+      <p>Error detection, correction, and guideline enforcement.</p>
+    </div>
+    <div class="card">
+      <h3>Video Capture</h3>
+      <p>Breaking down actions and labeling sequences for AI training.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="card-container">
+    <div class="card">
+      <h3>AI Image Annotation</h3>
+      <p>Labeled and verified thousands of images for machine learning datasets.</p>
+    </div>
+    <div class="card">
+      <h3>Video Action Segmentation</h3>
+      <p>Annotated step-by-step actions in first-person videos.</p>
+    </div>
+    <div class="card">
+      <h3>Quality Assurance Review</h3>
+      <p>Ensured consistency and accuracy across multiple datasets.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Email: your.email@example.com</p>
+  <p>Phone: +254 XXX XXX XXX</p>
+</section>
+
+<footer>
+  <p>© 2026 Long Adam. All rights reserved.</p>
+</footer>
+
+<script>
+  function scrollToSection() {
+    document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+  }
+</script>
+
+</body>
+</html>
